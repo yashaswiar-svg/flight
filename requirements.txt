@@ -1,0 +1,17 @@
+# Kafka Client (kafka-python-ng is maintained and compatible with modern Python 3.11+)
+kafka-python-ng>=2.2.2
+
+# HTTP API Client
+requests>=2.32.0
+
+# Environment Configuration
+python-dotenv>=1.0.1
+
+# PostgreSQL Driver (psycopg 3 recommended for modern Python runtimes)
+psycopg[binary]>=3.2.0
+
+# Data Validation and Schema Models
+pydantic>=2.9.0
+
+# Testing Framework
+pytest>=8.3.0

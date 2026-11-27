@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Application logs
+logs/
+*.log
+
+# Pytest and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
